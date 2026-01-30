@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css Position</title>
+    <style>
+      .static {
+        position: static;
+        border: 1px solid green;
+        margin-bottom: 200px;
+      }
+      .relative {
+        position: relative;
+        left: 50px;
+        border: 1px solid green;
+      }
+      .fixed {
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        width: 300px;
+        height: 200px;
+        border: 1px solid green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>position property</h1>
+    <div class="static">
+      an element with position:static;is always positioned according to the
+      normal flow of the page:
+    </div>
+    <div class="relative">this div element has position:relative;</div>
+    <div class="fixed">this div element has position:fixed;</div>
+  </body>
+</html>

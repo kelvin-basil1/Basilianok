@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kelvin Portofolio</title>
+    <!-- link to our stylesheet -->
+    <!--<link rel"=stylesheet" href="css/styleform.css"> -->
+    <link rel="stylesheet" href="styleform.css" />
+  </head>
+  <body>
+    <section class="wrapper-main">
+      <form action="example.html" method="post">
+        <label for="Firstname">Firstname</label>
+        <br />
+        <input
+          type="text"
+          id="Firstname"
+          name="Firstname"
+          placeholder="Firstname"
+        />
+        <br /><br />
+        <label for="Message">write something here</label>
+        <br />
+        <textarea
+          name="Message"
+          id="Message"
+          placeholder="write a Message"
+        ></textarea>
+        <br /><br />
+        <label>pick your eye color</label>
+        <br />
+        <input type="radio" id="eyecolorblue" name="eyecolor" value="Blue" />
+        <label for="eyecolorblue">Blue</label>
+        <input type="radio" id="eyecolorbrown" name="eyecolor" value="Brown" />
+        <label for="eyecolorbrown">Brown</label>
+        <input type="radio" id="eyecolorgreen" name="eyecolor" value="Green" />
+        <label for="eyecolorgreen">Green</label>
+        <br /><br />
+        <label>what pet do you have?</label>
+        <br />
+        <input type="checkbox" id="petcat" name="petcat" value="Cat" />
+        <label for="petcat">Cat</label>
+        <input type="checkbox" id="petdog" name="petdog" value="Dog" />
+        <label for="petdog">Dog</label>
+        <input type="checkbox" id="petbird" name="petbird" value="Bird" />
+        <label for="petbird">Bird</label>
+        <br /><br />
+        <label for="cartype">car type you own?</label>
+        <br />
+        <select name="cartype" id="cartype">
+          <option value="None">None</option>
+          <option value="Ford">Ford</option>
+          <option value="AUDI">Audi</option>
+          <option value="B.M.W">B.M.W</option>
+          <option value="JETOUR">Jetour</option>
+          <option value="MOBIUS">Mobius</option>
+        </select>
+        <br /><br />
+        <button type="submit" value="submit">Send data</button>
+      </form>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>horizontal navbar</title>
+    <style>
+     ul{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: #333333;
+        display: flex;
+     }
+     a{
+        display: block;
+        color: white;
+        padding: 14px 16px;
+        text-decoration: none;
+     } 
+     li a:hover{
+        background-color: aqua;
+        color: beige;
+     }
+     .image{
+        background-image:url("image/pexels-elvis-1316342-2528118.jpg");
+        background-color: cyan;
+        height: 500px;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+     }
+     .text{
+        text-align: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color:black;
+     }
+     button{
+        background-color: crimson;
+        color: black;
+        padding: 10px,10px,10px,10px;
+     }
+     footer{
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        background-color: aquamarine;
+        color: blueviolet;
+        text-align: center;
+     }
+    </style>
+</head>
+<body>
+    <!-- navbar -->
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="./contact.html">contact</a></li>
+        <li><a href="./about.html">About</a></li>
+     </ul>
+     <!-- hero section -->
+    <div class="image">
+        <div class="text">
+            <h1>I am Kelvin Developer</h1>
+            <h3>And am a Web Designer</h3>
+            <button>Hire Me</button>
+        </div>
+    </div>
+    <p>Poetry is a literary art using rhythmic and aesthetic qualities of language to evoke meaning, emotion, and experience, often structured in verse with elements like meter, rhyme, and imagery, distinct from prose by its focus on concentrated expression and sound. It can range from highly structured forms (sonnets, haikus) to free verse, serving as a powerful way to convey ideas, tell stories, or capture feelings, and is built on sound effects and figurative language.
+    </p>
+    <footer>
+        <p>this is a footer</p>
+    </footer>
+</body>
+</html>

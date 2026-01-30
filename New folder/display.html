@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Css Display</title>
+    <style>
+      body {
+        background: url("image/pexels-cottonbro-8453801.jpg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      p {
+        background-color: blue;
+        padding: 10px;
+      }
+      span {
+        background-color: gray;
+        color: green;
+        padding: 10px;
+        border: 1px solid black;
+      }
+      .box1 {
+        display: none;
+      }
+      .box2 {
+        display: block;
+      }
+      .box3 {
+        display: flex;
+      }
+      .box4 {
+        display: grid;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The display property</h1>
+    <div>
+      <h2>display:none</h2>
+      <p class="box1">
+        <span>text 1</span>
+        <span>text 2</span>
+        <span>text 3</span>
+      </p>
+    </div>
+    <div>
+      <h2>display:block</h2>
+      <p class="box2">
+        <span>text 1</span>
+        <span>text 2</span>
+        <span>text 3</span>
+      </p>
+    </div>
+    <div>
+      <h2>display:flex</h2>
+      <p class="box3">
+        <span>text 1</span>
+        <span>text 2</span>
+        <span>text 3</span>
+      </p>
+    </div>
+    <div>
+      <h3>display:grid</h3>
+      <p class="box4">
+        <span>text 1</span>
+        <span>text 2</span>
+        <span>text 3</span>
+      </p>
+    </div>
+  </body>
+</html>

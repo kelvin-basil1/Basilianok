@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project form</title>
+    <body>
+      <style>
+        body {
+          font-family: Georgia, "Times New Roman", Times, serif;
+          background-image: url("./image/thestandingdesk-sGdVTZ0wt0s-unsplash.jpg");
+        }
+
+        h1 {
+          text-align: center;
+          font-family: "Franklin Gothic Medium";
+          color: white;
+          text-decoration: underline;
+        }
+        input[type="text"],
+        select {
+          padding: 15px;
+          border-radius: 10px;
+          width: 100%;
+          display: inline-block;
+          box-sizing: border-box;
+        }
+        button {
+          padding: 10px;
+          border-radius: 20px;
+        }
+        textarea {
+          width: 300px;
+          height: 200px;
+          resize: horizontal;
+          border-radius: 10px;
+          
+        }
+        label {
+          color: white;
+          display: block;
+          margin-bottom: 10px;
+          margin-top: 10px;
+        }
+        .container {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border: 5px solid white;
+          border-radius: 20px;
+          padding-top: 30px;
+          padding-bottom: 30px;
+          width: 500px;
+          margin-left: 500px;
+        }
+        .form {
+          text-align: center;
+        }
+        button{
+            display: flex;
+            margin-top: 20px;
+            padding: 10px 10px 10px 10px;
+            width: 100%;
+            background-color: green;
+            color: white;
+            justify-content: center;
+        }
+      </style>
+    </body>
+  </head>
+  <body>
+    <h1>PROJECT FORM</h1>
+    <br />
+    <div class="container">
+      <form action="">
+        <label for="">FIRST NAME</label>
+        <input type="text" />
+        <label for="course">COURSE</label>
+        <select name="" id="" class="name">
+          <option value="">web design</option>
+          <option value="">cyber security</option>
+          <option value="">web development</option>
+          <option value="">video editing</option>
+        </select>
+
+        <label for="">PHONE NUMBER</label>
+        <input type="number" />
+
+        <label for="">TEACHING MODE</label>
+        <label for="">online</label>
+        <input type="checkbox" name="" id="" />
+        <label for="">physical class</label>
+        <input type="checkbox" name="" id="" />
+
+        <label for="Message">write something here</label>
+
+        <textarea
+          name="Message"
+          id="Message"
+          placeholder="write a Message"
+        ></textarea>
+
+        <button type="submit" value="submit">Submit</button>
+      </form>
+    </div>
+    <footer>
+      <p>this is afooter</p>
+    </footer>
+  </body>
+</html>
